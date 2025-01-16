@@ -88,6 +88,6 @@ For the disbelievers the word used is بئس القرار which means "evil abod
     1. (The followers of the misleaders will say): "Nay, you (too)! No welcome for you! It is you (misleaders) who brought this upon us (because you misled us in the world), so evil is this place to stay in!"
 
 
-<!-- Also see Qiyamah -->
+Also see [Qiyamah](../Q/qiyamah.md) 
 
 <br>

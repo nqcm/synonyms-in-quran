@@ -1,3 +1,9 @@
-# TOdo
+---
+hide:
+  - footer
+title: Qiyamah
+---
 
-Add darl al baath and yaum al akhirah from aakhirah here
+# Qiyamah
+
+Work in progress...
