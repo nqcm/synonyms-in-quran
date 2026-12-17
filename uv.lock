@@ -668,7 +668,7 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "mkdocs-material", extras = ["imaging"], specifier = ">=9.7.7" }]
+requires-dist = [{ name = "mkdocs-material", extras = ["imaging"], specifier = ">=9.8.2" }]
 
 [[package]]
 name = "tinycss2"
