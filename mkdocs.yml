@@ -66,12 +66,13 @@ theme:
     - navigation.tracking
     - search.share
 
-  plugins:
-    - social
-    - search:
-      lang:
-        - eng
-        - ar
-
 extra_css:
 - stylesheets/extra.css
+
+plugins:
+  - social:
+      enabled: !ENV [CI, false]
+  - search:
+      lang:
+        - en
+        - ar
