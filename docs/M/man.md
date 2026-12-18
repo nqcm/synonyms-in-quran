@@ -175,6 +175,8 @@ Allah has answered this objection in the Quran in the following ayaah
 
     1. And nothing prevented men from believing when the guidance came to them, except that they said: "Has Allâh sent a man as (His) Messenger?" Say: "If there were on the earth, angels walking about in peace and security, We should certainly have sent down for them from the heaven an angel as a Messenger."
 
+Also see [Jinn](../J/jinn.md) 
+
 
 ## Summary
 
