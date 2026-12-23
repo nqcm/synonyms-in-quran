@@ -25,6 +25,11 @@ Moreover, the book reflects al-Tha'alibi's deep respect for the Arabic language 
 *Fiqh al-Lughah* remains a vital resource for those seeking to understand the intricacies of Arabic, offering insights into the language's structure and its role in shaping the intellectual and literary heritage of the Islamic world.
 
 ## الفروق اللغوية - عسكري {#fql}
+*Al-Furūq al-Lughawiyyah* by Abū Hilāl al-Ḥasan ibn ʿAbd Allāh al-ʿAskarī is a book devoted entirely to the subject of this site: the differences between words whose meanings are so close that they are easily confused, such as knowledge and recognition (*ʿilm* and *maʿrifah*), or anger and displeasure (*ghaḍab* and *sukhṭ*). In his preface al-ʿAskarī says he could find no book that covered this subject properly, so he wrote one, drawing on the language of the Qur'an, of the jurists and theologians, and of everyday speech, and arranged it in thirty chapters.
+
+His first chapter argues that two different words in one language never mean exactly the same thing, for otherwise the second word would be superfluous. He then sets out the ways a difference can be found: how each word is used, its opposite, its derivation, the preposition a verb takes, and so on. Where no difference can be found, he says the two words come from two different dialects. Later scholars remembered him for this position: al-Zarkashī, for one, describes the book as a work in which al-ʿAskarī denied that true synonyms exist.
+
+References on this site link to the text on [al-Maktabah al-Shāmilah](https://shamela.ws/book/10414).
 
 ## مقائيس اللغة - ابن الفارس {#mql}
 *Muqayyis al-Lughah* (مقاييس اللغة) by Ibn Faris (d. 395 AH/1004 CE) is a foundational work in Arabic lexicography, known for its innovative approach to understanding the etymology and structure of Arabic words. Ahmad ibn Faris, a prominent linguist and scholar of the Arabic language, compiled this dictionary with the aim of uncovering the core meanings embedded within the roots of Arabic words.
@@ -45,11 +50,16 @@ An Arabic to Urdu dictionary. It is the translation of an Arabic to Arabic dicti
 ## منتهى الارب {#ma}
 An Arabic to Persian dictionary. 
 
-## محيط المحيط {#mm}
+## محيط المحيط - بطرس البستاني {#mm}
+*Muḥīṭ al-Muḥīṭ* by the Lebanese scholar Buṭrus al-Bustānī (d. 1300 AH/1883 CE) is a large dictionary of Arabic, first published in two volumes between 1867 and 1870. Several later dictionaries were built on it, among them *Aqrab al-Mawārid* by Saʿīd al-Shartūnī.
 
-## مرآة القرآن - {#mq}
+It is a modern work, and later critics, such as Anastās al-Karmalī, pointed out errors in it. On this site it is used only as supporting evidence, alongside the classical lexicons, and never as the sole authority for the meaning of a Qur'anic word.
 
-## القاموس الجديد - {#qj}
+## مرآة القرآن - حافظ عبد الحي {#mq}
+*Mirʾāt al-Qurʾān fī Lughat al-Qurʾān* is an Arabic–Urdu guide to the vocabulary of the Qur'an by Ḥāfiẓ ʿAbd al-Ḥayy, the paternal uncle of ʿAbd al-Raḥmān Kīlānī. In the preface to *Mutarādifāt al-Qurʾān*, Kilani says that he relied on it heavily for the references to ayat, and that in places he also drew on its research into the meanings of words, citing it where he did.
+
+## القاموس الجديد - وحيد الزمان كيرانوي {#qj}
+*Al-Qāmūs al-Jadīd* is a dictionary by Mawlānā Waḥīd al-Zamān Kairānawī (1930–1995), who taught hadith and Arabic at Darul Uloom Deoband. It was written for readers in the subcontinent who needed modern Arabic terms, and newer senses of older words, explained in Urdu, and it was published in both Arabic–Urdu and Urdu–Arabic editions. Kilani lists the Urdu–Arabic part among his sources, which suits a book like his that is arranged under Urdu headwords.
 
 ## غريب القرآن - ابن قتيبة {#gq}
 "Ibn Qutaybah's *Ghareeb al-Qur'an* is a seminal work in the field of Quranic studies, focusing on the explanation of rare and obscure words found within the Quran. Compiled by the renowned Islamic scholar, linguist, and historian Abu Muhammad Abdullah ibn Muslim ibn Qutaybah (213-276 AH/828-889 CE), this book serves as an indispensable resource for scholars and students alike who seek to deepen their understanding of the Quranic language.
