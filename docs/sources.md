@@ -45,7 +45,7 @@ Ibn Faris posited that every Arabic root has a fundamental meaning, from which o
 The influence of *Muqayyis al-Lughah* extends beyond its time, serving as a key reference for later scholars and contributing to the development of Arabic linguistics. Ibn Faris's innovative approach has made this work an enduring legacy in the study of the Arabic language, offering a profound understanding of how words convey meaning in a systematized and logical manner.
 
 ## منجد {#mnjd}
-An Arabic to Urdu dictionary. It is the translation of an Arabic to Arabic dictionary. The original Arabic to Arabic dictionary was compiled by an orientalist named Louise Malouf.
+An Arabic to Urdu dictionary. It is the translation of an Arabic to Arabic dictionary. The original Arabic to Arabic dictionary was compiled by Louis Maʿlūf (1867–1946), a Lebanese Jesuit priest.
 
 ## منتهى الارب {#ma}
 An Arabic to Persian dictionary. 
