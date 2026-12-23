@@ -60,6 +60,21 @@ Ibn Qutaybah's approach is not merely philological but also aims to make the Qur
 
 The book remains a critical text in the study of Quranic exegesis and Arabic linguistics, reflecting Ibn Qutaybah's scholarly rigor and his commitment to preserving the linguistic heritage of the Quran."
 
+## تفسير الطبري - ابن جرير الطبري {#tbr}
+*Jāmiʿ al-Bayān ʿan Taʾwīl Āy al-Qurʾān* by Muḥammad ibn Jarīr al-Ṭabarī (d. 310 AH/923 CE) is the earliest complete commentary on the Qur'an to have come down to us, and one of the most important. For each ayah, al-Ṭabarī gathers the explanations of the Companions, their Successors and later scholars, each with its chain of narrators, and then usually says which explanation he prefers and why. This makes his tafsir the best place to see how the earliest generations understood a word, and where they differed.
+
+References on this site are to the edition of ʿAbd Allāh al-Turkī, with links to [al-Maktabah al-Shāmilah](https://shamela.ws/book/7798).
+
+## التحرير والتنوير - ابن عاشور {#ia}
+*Al-Taḥrīr wa-l-Tanwīr* by Muḥammad al-Ṭāhir ibn ʿĀshūr (d. 1393 AH/1973 CE), the Tunisian scholar of the Zaytūnah, is a modern commentary with a special interest in the Arabic language. Ibn ʿĀshūr pays close attention to grammar, rhetoric and the precise meaning of words, and often asks why the Qur'an chose one word or construction rather than another. That makes him especially useful for a site about near-synonyms.
+
+References on this site link to the text on [al-Maktabah al-Shāmilah](https://shamela.ws/book/9776).
+
+## تفسير ابن كثير - ابن كثير {#ik}
+*Tafsīr al-Qurʾān al-ʿAẓīm* by ʿImād al-Dīn Ismāʿīl ibn Kathīr (d. 774 AH/1373 CE) of Damascus is one of the most widely read commentaries on the Qur'an. Ibn Kathīr explains the Qur'an first by the Qur'an itself, then by hadith and the reports of the early generations, which he often quotes from al-Ṭabarī. His commentary is a clear, reliable guide to the generally accepted meaning of an ayah.
+
+References on this site are to the edition published by Awlād al-Shaykh, with links to [al-Maktabah al-Shāmilah](https://shamela.ws/book/1509).
+
 ## مترادفات القرآن - عبدالرحمن كيلاني {#mtfq}
 I am going to lean heavily on this book, which is an excellent (and possibly unique) book in Urdu on this topic. For many words just a translation of his work would suffice. But for other words I am going to add more content based on my personal research, InShaAllah!
 
