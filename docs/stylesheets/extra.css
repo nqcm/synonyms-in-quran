@@ -1,4 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&display=swap");
+
+/* Literata has no Arabic, so Arabic words in English text and headings fall through to Scheherazade New */
+body {
+  --md-text-font-family: var(--md-text-font, _), "Scheherazade New", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+}
+
+/* Body text: ~18px on phones (Material's root size is 20px), Material's default on large screens */
+.md-typeset {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-typeset {
+    font-size: 0.8rem;
+  }
+}
+
+/* Arabic: larger, with room between lines for full tashkeel */
+.md-typeset [dir=rtl] {
+  font-family: "Scheherazade New", "Noto Naskh Arabic", serif;
+  font-size: 1.25em;
+  line-height: 2;
+}
+
+/* Quotes: same size as body, a little more space around them */
 .md-typeset .admonition,
 .md-typeset details {
-  font-size: 18px;
+  font-size: inherit;
+  margin: 1.5em 0;
+}
+
+.md-typeset .footnote {
+  font-size: 0.85em;
+}
+
+/* Comfortable line length on wide screens (phones keep Material's side margins) */
+@media screen and (min-width: 76.25em) {
+  .md-content__inner {
+    max-width: 70ch;
+    margin-inline: auto;
+  }
+}
+
+/* Softer text colour in dark mode */
+[data-md-color-scheme="slate"] {
+  --md-typeset-color: #d6d6d6;
 }

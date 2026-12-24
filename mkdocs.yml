@@ -52,11 +52,20 @@ theme:
   name: material
   annotation: material/plus-circle
   font:
-    text: Noto Naskh Arabic
+    text: Literata
   palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
     - scheme: slate
       primary: teal
       accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
 
   logo: img/logo.png
   favicon: img/favicon.png
