@@ -1,0 +1,104 @@
+# Social card layout for the Material social plugin (see mkdocs.yml).
+# Background art is generated as layouts/assets/background.png.
+
+definitions:
+
+  - &site_name >-
+    {{ config.site_name }}
+
+  # On the home page the site name is the headline; elsewhere the page title.
+  - &page_title >-
+    {%- if page.is_homepage -%}
+      {{ config.site_name }}
+    {%- else -%}
+      {{ page.meta.get("title", page.title) }}
+    {%- endif -%}
+
+  - &page_title_with_site_name >-
+    {%- if not page.is_homepage -%}
+      {{ page.meta.get("title", page.title) }} - {{ config.site_name }}
+    {%- else -%}
+      {{ config.site_name }}
+    {%- endif -%}
+
+  - &page_description >-
+    {{ page.meta.get("description", config.site_description) | x }}
+
+  - &site_url >-
+    {{ config.site_url | replace("https://", "") | replace("http://", "") }}
+
+tags:
+  og:type: website
+  og:title: *page_title_with_site_name
+  og:description: *page_description
+  og:image: "{{ image.url }}"
+  og:image:type: "{{ image.type }}"
+  og:image:width: "{{ image.width }}"
+  og:image:height: "{{ image.height }}"
+  og:url: "{{ page.canonical_url }}"
+  twitter:card: summary_large_image
+  twitter:title: *page_title_with_site_name
+  twitter:description: *page_description
+  twitter:image: "{{ image.url }}"
+
+size: { width: 1200, height: 630 }
+layers:
+
+  - background:
+      image: layouts/assets/background.png
+
+  # Logo
+  - size: { width: 52, height: 52 }
+    offset: { x: 80, y: 70 }
+    background:
+      image: docs/img/logo.png
+
+  # Site name
+  - size: { width: 600, height: 34 }
+    offset: { x: 148, y: 79 }
+    typography:
+      content: *site_name
+      color: "#4cc9b9"
+      font:
+        family: Noto Sans
+        style: Bold
+
+  # Accent rule
+  - size: { width: 72, height: 5 }
+    offset: { x: 80, y: 196 }
+    background:
+      color: "#009485"
+
+  # Title
+  - size: { width: 720, height: 220 }
+    offset: { x: 78, y: 232 }
+    typography:
+      content: *page_title
+      color: "#ffffff"
+      overflow: shrink
+      line:
+        amount: 2
+        height: 1.2
+      font:
+        family: Noto Serif
+        style: Bold
+
+  # Description
+  - size: { width: 720, height: 34 }
+    offset: { x: 80, y: 486 }
+    typography:
+      content: *page_description
+      color: "#b4bfc6"
+      font:
+        family: Noto Sans
+        style: Regular
+
+  # Address
+  - size: { width: 720, height: 26 }
+    offset: { x: 80, y: 540 }
+    typography:
+      content: *site_url
+      color: "#4cc9b9"
+      font:
+        family: Noto Sans
+        style: Regular

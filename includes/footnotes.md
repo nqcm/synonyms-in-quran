@@ -10,5 +10,6 @@
 [^GQ]: :material-book: [غريب القرآن](../sources.md#gq)
 [^MTFQ]: :material-book: [مترادفات القرآن](../sources.md#mtfq)
 [^HW]: :material-book: [The Hens Wehr dictionary](../sources.md#hw)
-
-
+[^TBR]: :material-book: [تفسير الطبري](../sources.md#tbr)
+[^IA]: :material-book: [التحرير والتنوير](../sources.md#ia)
+[^IK]: :material-book: [تفسير ابن كثير](../sources.md#ik)

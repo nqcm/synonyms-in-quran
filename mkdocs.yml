@@ -1,5 +1,5 @@
 site_name: Synonyms in Quran
-site_description: "A comparision of synonyms in Quran."
+site_description: "A comparison of synonyms in Quran."
 site_url: "https://nqcm.github.io/synonyms-in-quran"
 site_author: "Naveera Ashraf"
 
@@ -59,7 +59,7 @@ theme:
       accent: teal
 
   logo: img/logo.png
-  favicon: img/logo.png
+  favicon: img/favicon.png
   features:
     - navigation.indexes
     - navigation.instant
@@ -72,6 +72,7 @@ extra_css:
 plugins:
   - social:
       enabled: !ENV [CI, false]
+      cards_layout: card
   - search:
       lang:
         - en
