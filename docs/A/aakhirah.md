@@ -21,12 +21,11 @@ The opposite of Aakhirah is "Dunya" (الحياة الدنيا) which means "thi
 
 !!! quote "Surah Al-Baqarah - 4"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَالَّذِينَ يُؤْمِنُونَ بِمَا أُنزِلَ إِلَيْكَ وَمَا أُنزِلَ مِن قَبْلِكَ وَبِالْآخِرَةِ هُمْ يُوقِنُونَ
-    </div> (1) </div>
+    </div>
 
-    1. And who believe in (the Qur’ân and the Sunnah ) which has been sent down (revealed) to you (O Muhammad صلى الله عليه وسلم) and in that which was sent down before you [the Taurât (Torah) and the Injeel (Gospel), etc.] and they believe with certainty in the Hereafter. (Resurrection, recompense of their good and bad deeds, Paradise and Hell).
+    *And who believe in (the Qur’ân and the Sunnah ) which has been sent down (revealed) to you (O Muhammad صلى الله عليه وسلم) and in that which was sent down before you [the Taurât (Torah) and the Injeel (Gospel), etc.] and they believe with certainty in the Hereafter. (Resurrection, recompense of their good and bad deeds, Paradise and Hell).*
 
 ## دار الآخرة
 
@@ -36,30 +35,27 @@ But in this furthest life, everyone will be rewarded an abode depending on their
 
 !!! quote "Surah An-Nahl - 30"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَقِيلَ لِلَّذِينَ اتَّقَوْا مَاذَا أَنزَلَ رَبُّكُمْ ۚ قَالُوا خَيْرًا ۗ لِّلَّذِينَ أَحْسَنُوا فِي هَٰذِهِ الدُّنْيَا حَسَنَةٌ ۚ وَلَدَارُ الْآخِرَةِ خَيْرٌ ۚ وَلَنِعْمَ دَارُ الْمُتَّقِينَ
-    </div> (1) </div>
+    </div>
 
-    1. And (when) it is said to those who are the Muttaqûn (the pious - See V.2:2) "What is it that your Lord has sent down?" They say: "That which is good." For those who do good in this world, there is good, and the home of the Hereafter will be better. And excellent indeed will be the home (i.e. Paradise) of the Muttaqûn.
+    *And (when) it is said to those who are the Muttaqûn (the pious - See V.2:2) "What is it that your Lord has sent down?" They say: "That which is good." For those who do good in this world, there is good, and the home of the Hereafter will be better. And excellent indeed will be the home (i.e. Paradise) of the Muttaqûn.*
 
 !!! quote "Surah Ar-Ra'd - 25"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَالَّذِينَ يَنقُضُونَ عَهْدَ اللَّهِ مِن بَعْدِ مِيثَاقِهِ وَيَقْطَعُونَ مَا أَمَرَ اللَّهُ بِهِ أَن يُوصَلَ وَيُفْسِدُونَ فِي الْأَرْضِ ۙ أُولَٰئِكَ لَهُمُ اللَّعْنَةُ وَلَهُمْ سُوءُ الدَّارِ
-    </div> (1) </div>
+    </div>
 
-    1. And those who break the Covenant of Allâh, after its ratification, and sever that which Allâh has commanded to be joined (i.e. they sever the bond of kinship and are not good to their relatives), and work mischief in the land, on them is the curse (i.e. they will be far away from Allâh’s Mercy), and for them is the unhappy (evil) home (i.e. Hell).
+    *And those who break the Covenant of Allâh, after its ratification, and sever that which Allâh has commanded to be joined (i.e. they sever the bond of kinship and are not good to their relatives), and work mischief in the land, on them is the curse (i.e. they will be far away from Allâh’s Mercy), and for them is the unhappy (evil) home (i.e. Hell).*
 
 !!! quote "Surah Ibrahim - 28"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     أَلَمْ تَرَ إِلَى الَّذِينَ بَدَّلُوا نِعْمَتَ اللَّهِ كُفْرًا وَأَحَلُّوا قَوْمَهُمْ دَارَ الْبَوَارِ
-    </div> (1) </div>
+    </div>
 
-    1. Have you not seen those who have changed the Blessings of Allâh into disbelief (by denying Prophet Muhammad صلى الله عليه و سلم and his Message of Islâm), and caused their people to dwell in the house of destruction?
+    *Have you not seen those who have changed the Blessings of Allâh into disbelief (by denying Prophet Muhammad صلى الله عليه و سلم and his Message of Islâm), and caused their people to dwell in the house of destruction?*
 
 
 
@@ -71,21 +67,19 @@ For the disbelievers the word used is بئس القرار which means "evil abod
 
 !!! quote "Surah Ghafir - 39"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     يَا قَوْمِ إِنَّمَا هَٰذِهِ الْحَيَاةُ الدُّنْيَا مَتَاعٌ وَإِنَّ الْآخِرَةَ هِيَ دَارُ الْقَرَارِ
-    </div> (1) </div>
+    </div>
 
-    1. "O my people! Truly, this life of the world is nothing but a (quick passing) enjoyment, and verily, the Hereafter that is the home that will remain forever."
+    *"O my people! Truly, this life of the world is nothing but a (quick passing) enjoyment, and verily, the Hereafter that is the home that will remain forever."*
 
 !!! quote "Surah Sad - 60"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     قَالُوا بَلْ أَنتُمْ لَا مَرْحَبًا بِكُمْ ۖ أَنتُمْ قَدَّمْتُمُوهُ لَنَا ۖ فَبِئْسَ الْقَرَارُ
-    </div> (1) </div>
+    </div>
 
-    1. (The followers of the misleaders will say): "Nay, you (too)! No welcome for you! It is you (misleaders) who brought this upon us (because you misled us in the world), so evil is this place to stay in!"
+    *(The followers of the misleaders will say): "Nay, you (too)! No welcome for you! It is you (misleaders) who brought this upon us (because you misled us in the world), so evil is this place to stay in!"*
 
 
 Also see [Qiyamah](../Q/qiyamah.md) 
