@@ -27,12 +27,11 @@ Ibn Qutaybah, the author of Ghareeb al-Quran[^GQ], says that man is called إن�
 
 !!! quote "Surah al-Qasa - 29"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     فَلَمَّا قَضَىٰ مُوسَى الْأَجَلَ وَسَارَ بِأَهْلِهِ آنَسَ مِن جَانِبِ الطُّورِ نَارًا قَالَ لِأَهْلِهِ امْكُثُوا إِنِّي آنَسْتُ نَارًا لَّعَلِّي آتِيكُم مِّنْهَا بِخَبَرٍ أَوْ جَذْوَةٍ مِّنَ النَّارِ لَعَلَّكُمْ تَصْطَلُونَ    
-    </div> (1) </div>
+    </div>
 
-    1. Then, when Mûsâ (Moses) had fulfilled the term, and was travelling with his family, he saw a fire in the direction of Tûr (Mount). He said to his family: "Wait, I have seen a fire; perhaps I may bring you from there some information, or a burning fire-brand that you may warm yourselves."
+    *Then, when Mûsâ (Moses) had fulfilled the term, and was travelling with his family, he saw a fire in the direction of Tûr (Mount). He said to his family: "Wait, I have seen a fire; perhaps I may bring you from there some information, or a burning fire-brand that you may warm yourselves."*
 
 Abdul Rahman Kilani has preferred this view in his book[^MTFQ] based on the ayaah where Allah has mentioned Jinn and Ins as ثقلان - the two heavy (responsible) creations.
 
@@ -48,24 +47,22 @@ Both إنس and إنسان are generic nouns and they can mean either a single p
 
 !!! quote "Surah al-Ma'arij - 19"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     إِنَّ الْإِنسَانَ خُلِقَ هَلُوعًا    
-    </div> (1) </div>
+    </div>
 
-    1. Verily, man was created very impatient;
+    *Verily, man was created very impatient;*
 
 
 The singular of إنس is إنسيٌ as in the following ayaah:
 
 !!! quote "Surah Maryam - 26"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا ۖ فَإِمَّا تَرَيِنَّ مِنَ الْبَشَرِ أَحَدًا فَقُولِي إِنِّي نَذَرْتُ لِلرَّحْمَٰنِ صَوْمًا فَلَنْ أُكَلِّمَ الْيَوْمَ إِنسِيًّا    
-    </div> (1) </div>
+    </div>
 
-    1. "So eat and drink and be glad. And if you see any human being, say: ‘Verily! I have vowed a fast unto the Most Gracious (Allâh) so I shall not speak to any human being this day.’"
+    *"So eat and drink and be glad. And if you see any human being, say: ‘Verily! I have vowed a fast unto the Most Gracious (Allâh) so I shall not speak to any human being this day.’"*
 
 The plural of إنس is ناس , أناس , and أناسي. 
 
@@ -73,35 +70,32 @@ The word ناس is even more generic in nature. Quran usually uses this word as 
 
 !!! quote "Surah al-Baqarah - 21"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     يَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ    
-    </div> (1) </div>
+    </div>
 
-    1. O mankind! Worship your Lord (Allâh), Who created you and those who were before you so that you may become Al-Muttaqûn.
+    *O mankind! Worship your Lord (Allâh), Who created you and those who were before you so that you may become Al-Muttaqûn.*
 
 أُناس is used for such a group of humans which is different from others, for example, owing to the family, tribe, or any other classification.
 
 !!! quote "Surah al-Baqarah - 60"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَإِذِ اسْتَسْقَىٰ مُوسَىٰ لِقَوْمِهِ فَقُلْنَا اضْرِب بِّعَصَاكَ الْحَجَرَ ۖ فَانفَجَرَتْ مِنْهُ اثْنَتَا عَشْرَةَ عَيْنًا ۖ قَدْ عَلِمَ كُلُّ أُنَاسٍ مَّشْرَبَهُمْ ۖ كُلُوا وَاشْرَبُوا مِن رِّزْقِ اللَّهِ وَلَا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ     
-    </div> (1) </div>
+    </div>
 
-    1. And (remember) when Mûsâ (Moses) asked for water for his people, We said: "Strike the stone with your stick." Then gushed forth therefrom twelve springs. Each (group of) people knew its own place for water. "Eat and drink of that which Allâh has provided and do not act corruptly, making mischief on the earth."
+    *And (remember) when Mûsâ (Moses) asked for water for his people, We said: "Strike the stone with your stick." Then gushed forth therefrom twelve springs. Each (group of) people knew its own place for water. "Eat and drink of that which Allâh has provided and do not act corruptly, making mischief on the earth."*
 
 
 And أناسي is used for a very large group of people, a crowd, or a nation.
 
 !!! quote "Surah al-Furqaan - 49"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     لِّنُحْيِيَ بِهِ بَلْدَةً مَّيْتًا وَنُسْقِيَهُ مِمَّا خَلَقْنَا أَنْعَامًا وَأَنَاسِيَّ كَثِيرًا    
-    </div> (1) </div>
+    </div>
 
-    1. That We may give life thereby to a dead land, and We give to drink thereof many of the cattle and men that We had created.
+    *That We may give life thereby to a dead land, and We give to drink thereof many of the cattle and men that We had created.*
 
 
 ## آدم
@@ -138,12 +132,11 @@ The base meaning of this root is to exhibit something with beauty and elegance[^
 
 !!! quote "Surah al-Muddaththir - 29"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     لَوَّاحَةٌ لِّلْبَشَرِ    
-    </div> (1) </div>
+    </div>
 
-    1. Burning and blackening the skins!
+    *Burning and blackening the skins!*
 
 
 The word بشر is used for human beings because of the skin which is the outer covering of the human body, as opposed to animals who have fur, feather, or scales[^MR].
@@ -152,12 +145,11 @@ The word بشر can be used for singular, plural, masculine, and feminine. Howev
 
 !!! quote "Surah al-Muminoon - 47"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     فَقَالُوا أَنُؤْمِنُ لِبَشَرَيْنِ مِثْلِنَا وَقَوْمُهُمَا لَنَا عَابِدُونَ    
-    </div> (1) </div>
+    </div>
 
-    1. And We said: They said: "Shall we believe in two men like ourselves, and their people are obedient to us with humility (and we use them to serve us as we like)."
+    *And We said: They said: "Shall we believe in two men like ourselves, and their people are obedient to us with humility (and we use them to serve us as we like)."*
 
 
 This word is used in Quran whenever the context is about man's physique, his built, his natural traits and/or weaknesses. In this aspect the opposite of this word is مَلك meaning angel who is devoid of all those traits and weaknesses.
@@ -168,12 +160,11 @@ Allah has answered this objection in the Quran in the following ayaah
 
 !!! quote "Surah al-Isra - 94-95"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَمَا مَنَعَ النَّاسَ أَن يُؤْمِنُوا إِذْ جَاءَهُمُ الْهُدَىٰ إِلَّا أَن قَالُوا أَبَعَثَ اللَّهُ بَشَرًا رَّسُولًا  قُل لَّوْ كَانَ فِي الْأَرْضِ مَلَائِكَةٌ يَمْشُونَ مُطْمَئِنِّينَ لَنَزَّلْنَا عَلَيْهِم مِّنَ السَّمَاءِ مَلَكًا رَّسُولًا     
-    </div> (1) </div>
+    </div>
 
-    1. And nothing prevented men from believing when the guidance came to them, except that they said: "Has Allâh sent a man as (His) Messenger?" Say: "If there were on the earth, angels walking about in peace and security, We should certainly have sent down for them from the heaven an angel as a Messenger."
+    *And nothing prevented men from believing when the guidance came to them, except that they said: "Has Allâh sent a man as (His) Messenger?" Say: "If there were on the earth, angels walking about in peace and security, We should certainly have sent down for them from the heaven an angel as a Messenger."*
 
 Also see [Jinn](../J/jinn.md) 
 

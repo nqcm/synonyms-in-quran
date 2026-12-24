@@ -30,23 +30,21 @@ In the following ayaah, the word سكن is used in the meaning of physical rest.
 
 !!! quote "Surah al-Qasas - 73"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَمِن رَّحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ وَلِتَبْتَغُوا مِن فَضْلِهِ وَلَعَلَّكُمْ تَشْكُرُونَ    
-    </div> (1) </div>
+    </div>
 
-    1. It is out of His Mercy that He has made for you the night and the day that you may rest therein (i.e. during the night) and that you may seek of His Bounty (i.e. during the day) - and in order that you may be grateful.
+    *It is out of His Mercy that He has made for you the night and the day that you may rest therein (i.e. during the night) and that you may seek of His Bounty (i.e. during the day) - and in order that you may be grateful.*
 
 And in the following ayaah, the word سكن is used in the meaning of mental peace.
 
 !!! quote "Surah al-Tawbah - 103"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     خُذْ مِنْ أَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيهِم بِهَا وَصَلِّ عَلَيْهِمْ ۖ إِنَّ صَلَاتَكَ سَكَنٌ لَّهُمْ ۗ وَاللَّهُ سَمِيعٌ عَلِيمٌ     
-    </div> (1) </div>
+    </div>
 
-    1. Take Sadaqah (alms) from their wealth in order to purify them and sanctify them with it, and invoke Allâh for them. Verily! Your invocations are a source of security for them; and Allâh is All-Hearer, All-Knower.
+    *Take Sadaqah (alms) from their wealth in order to purify them and sanctify them with it, and invoke Allâh for them. Verily! Your invocations are a source of security for them; and Allâh is All-Hearer, All-Knower.*
 
 ## سبت
 
@@ -60,12 +58,11 @@ The basic meaning of this word is peace and tranquility[^MQL], or a rest after w
 
 !!! quote "Surah al-Naba - 9"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا    
-    </div> (1) </div>
+    </div>
 
-    1. And We have made your sleep as a thing for rest.
+    *And We have made your sleep as a thing for rest.*
 
 ## ارتفق
 
@@ -91,34 +88,31 @@ In the following ayaah, the word مُرْتَفَق is used for the resting plac
 
 !!! quote "Surah al-Kahaf - 29"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَقُلِ الْحَقُّ مِن رَّبِّكُمْ ۖ فَمَن شَاءَ فَلْيُؤْمِن وَمَن شَاءَ فَلْيَكْفُرْ ۚ إِنَّا أَعْتَدْنَا لِلظَّالِمِينَ نَارًا أَحَاطَ بِهِمْ سُرَادِقُهَا ۚ وَإِن يَسْتَغِيثُوا يُغَاثُوا بِمَاءٍ كَالْمُهْلِ يَشْوِي الْوُجُوهَ ۚ بِئْسَ الشَّرَابُ وَسَاءَتْ مُرْتَفَقًا     
-    </div> (1) </div>
+    </div>
 
-    1. And say: "The truth is from your Lord." Then whosoever wills, let him believe; and whosoever wills, let him disbelieve. Verily, We have prepared for the Zâlimûn (polytheists and wrong-doers.), a Fire whose walls will be surrounding them (disbelievers in the Oneness of Allâh). And if they ask for help (relief, water), they will be granted water like boiling oil, that will scald their faces. Terrible is the drink, and an evil Murtafaq (dwelling, resting place.)!
+    *And say: "The truth is from your Lord." Then whosoever wills, let him believe; and whosoever wills, let him disbelieve. Verily, We have prepared for the Zâlimûn (polytheists and wrong-doers.), a Fire whose walls will be surrounding them (disbelievers in the Oneness of Allâh). And if they ask for help (relief, water), they will be granted water like boiling oil, that will scald their faces. Terrible is the drink, and an evil Murtafaq (dwelling, resting place.)!*
 
 And in the same surah we find the word مُرْتَفَق is used for the resting place of the believers in Paradise.
 
 !!! quote "Surah al-Kahaf - 31"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     أُولَٰئِكَ لَهُمْ جَنَّاتُ عَدْنٍ تَجْرِي مِن تَحْتِهِمُ الْأَنْهَارُ يُحَلَّوْنَ فِيهَا مِنْ أَسَاوِرَ مِن ذَهَبٍ وَيَلْبَسُونَ ثِيَابًا خُضْرًا مِّن سُندُسٍ وَإِسْتَبْرَقٍ مُّتَّكِئِينَ فِيهَا عَلَى الْأَرَائِكِ ۚ نِعْمَ الثَّوَابُ وَحَسُنَتْ مُرْتَفَقًا     
-    </div> (1) </div>
+    </div>
 
-    1. These! For them will be ‘Adn (Eden) Paradise (everlasting Gardens); wherein rivers flow underneath them; therein they will be adorned with bracelets of gold, and they will wear green garments of fine and thick silk. They will recline therein on raised thrones. How good is the reward, and what an excellent Murtafaq (dwelling, resting place.)!
+    *These! For them will be ‘Adn (Eden) Paradise (everlasting Gardens); wherein rivers flow underneath them; therein they will be adorned with bracelets of gold, and they will wear green garments of fine and thick silk. They will recline therein on raised thrones. How good is the reward, and what an excellent Murtafaq (dwelling, resting place.)!*
 
 In the following ayaah we find the plural of the word مرفق meaning elbows.
 
 !!! quote "Surah al-Maidaah - 6"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا قُمْتُمْ إِلَى الصَّلَاةِ فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ ۚ    
-    </div> (1) </div>
+    </div>
 
-    1. O you who believe, when you rise for Salāh, (prayer) wash your faces and your hands up to the elbows, and make MasH (wiping by hands) of your heads and (wash) your feet up to the ankles. 
+    *O you who believe, when you rise for Salāh, (prayer) wash your faces and your hands up to the elbows, and make MasH (wiping by hands) of your heads and (wash) your feet up to the ankles.*
 
 
 [^MQL]: :material-book: [مقائيس اللغة](../sources.md#mql)

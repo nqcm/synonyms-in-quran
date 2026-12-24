@@ -48,8 +48,8 @@ Kilani adds another shade to its meaning. For him, *amal* is a wish that is expe
     <div dir=rtl>
     أَرْجُو وَآمُلُ أَنْ تَدْنُوَ مَوَدَّتُهَا ... وَمَا إِخَالُ لَدَيْنَا مِنْكِ تَنْوِيلُ
     </div>
+    *I hope, and I keep hoping, that her love will draw near, though I don't imagine you will ever grant me anything.* 
 
-*I hope, and I keep hoping, that her love will draw near, though I don't imagine you will ever grant me anything.* 
 
 It is interesting to see that in the first half both words for hope appear: *arjū* and *āmulu*. The second half is pure *amal*: he keeps hoping while expecting nothing.
 
@@ -61,12 +61,11 @@ In the first, the disbelievers are left to their eating and enjoyment, and *amal
 
 !!! quote "Surah al-Hijr - 3"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     ذَرْهُمْ يَأْكُلُوا وَيَتَمَتَّعُوا وَيُلْهِهِمُ الْأَمَلُ ۖ فَسَوْفَ يَعْلَمُونَ
-    </div> (1) </div>
+    </div>
 
-    1. Leave them to eat and enjoy, and let them be preoccupied with (false) hope. They will come to know!
+    *Leave them to eat and enjoy, and let them be preoccupied with (false) hope. They will come to know!*
 
 Al-Ṭabarī explains that this hope distracts them from taking their share of obedience to Allah and from preparing for their return to Him[^TBR-15-3]. Ibn ʿĀshūr says it makes them forget what they ought to remember: chasing what they will never reach turns them away from thinking about the resurrection and the life after it[^IA-15-3]. Ibn Kathīr calls the ayah a severe threat: the hope distracts them from repentance and turning back[^IK-15-3]. 
 
@@ -76,12 +75,11 @@ But now look at the second use:
 
 !!! quote "Surah al-Kahf - 46"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     الْمَالُ وَالْبَنُونَ زِينَةُ الْحَيَاةِ الدُّنْيَا ۖ وَالْبَاقِيَاتُ الصَّالِحَاتُ خَيْرٌ عِنْدَ رَبِّكَ ثَوَابًا وَخَيْرٌ أَمَلًا
-    </div> (1) </div>
+    </div>
 
-    1. Wealth and children are the adornment of the life of this world. But the good righteous deeds, that last, are better with your Lord for rewards and better in respect of hope.
+    *Wealth and children are the adornment of the life of this world. But the good righteous deeds, that last, are better with your Lord for rewards and better in respect of hope.*
 
 Here *amal* is not blamed at all. Good deeds are "better in *amal*". Al-Ṭabarī explains: what the poor believers hope for from their good deeds is better than what the wealthy chiefs hope for from their wealth and sons[^TBR-18-46]. Ibn ʿĀshūr explains why it is better. Someone who pins his hope on wealth and sons is hoping for something doubtful, and limited to its term. Someone who hopes for the reward of good deeds is hoping for something promised by the One who is true to His promise[^IA-18-46].
 
@@ -105,7 +103,8 @@ Both Raghib and Ibn Fāris put this root under one idea, *taqdīr*: determining 
     وَالتَّمَنِّي: تقدير شيء في النّفس وتصويره فيها، وذلك قد يكون عن تخمين وظنّ، ويكون عن رويّة وبناء على أصل، لكن لمّا كان أكثره عن تخمين صار الكذب له أملك، فأكثر التّمنّي تصوّر ما لا حقيقة له
     </div>
 
-In plain English: *tamannī* is measuring something out in your mind and painting a picture of it there. That picture can come from guesswork, or from careful thought built on a real foundation. But since most of it is guesswork, lying is closer to it, and most wishing is picturing what has no reality[^MR-mny].
+    *tamannī is measuring something out in your mind and painting a picture of it there. That picture can come from guesswork, or from careful thought built on a real foundation. But since most of it is guesswork, lying is closer to it, and most wishing is picturing what has no reality[^MR-mny].*
+
 
 Kilani follows Raghib but makes it absolute: for him, *umniyyah* is always a wish with no basis, built on guesswork. A wish that does have a basis, he says, is called *rajāʾ* (hope)[^MTFQ-75]. Notice the difference: Raghib says "most", and explicitly allows a second kind built on sound reflection. Kilani says "always". We will see below that the Qur'an has at least one use that fits Raghib better.
 
@@ -121,25 +120,22 @@ The plural *amānī* is the Qur'an's word for comfortable stories people tell th
 
 !!! quote "Surah al-Baqarah - 111"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَقَالُوا لَنْ يَدْخُلَ الْجَنَّةَ إِلَّا مَنْ كَانَ هُودًا أَوْ نَصَارَىٰ ۗ تِلْكَ أَمَانِيُّهُمْ ۗ قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ
-    </div> (1) </div>
+    </div>
 
-    1. And they say, "None shall enter Paradise unless he be a Jew or a Christian." These are their own desires. Say (O Muhammad صلى الله عليه وسلم), "Produce your proof if you are truthful."
+    *And they say, "None shall enter Paradise unless he be a Jew or a Christian." These are their own desires. Say (O Muhammad صلى الله عليه وسلم), "Produce your proof if you are truthful."*
 
-"Those are their *amānī*", and then: bring your proof. That is the test of an *umniyyah*. A wish built on something real can show its foundation. A daydream cannot.
 
 In 2:78, *amānī* sits right beside *ẓann* (guessing):
 
 !!! quote "Surah al-Baqarah - 78"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَمِنْهُمْ أُمِّيُّونَ لَا يَعْلَمُونَ الْكِتَابَ إِلَّا أَمَانِيَّ وَإِنْ هُمْ إِلَّا يَظُنُّونَ
-    </div> (1) </div>
+    </div>
 
-    1. And there are among them (Jews) unlettered people, who know not the Book, but they trust upon false desires and they but guess.
+    *And there are among them (Jews) unlettered people, who know not the Book, but they trust upon false desires and they but guess.*
 
 The early scholars interpreted this word in this ayah in several ways. Al-Ṭabarī reports, among others: lies (Mujāhid, and Ibn ʿAbbās); wishing from Allah what is not theirs (Qatādah and Abū al-ʿĀliyah); and tales (Ibn ʿAbbās). His own preference is that *tamannī* here means inventing and fabricating lies[^TBR-2-78]. Ibn ʿĀshūr gives two meanings. *Amānī* are pictures in the mind, beliefs their owners take for the truth that are not true; or they are practices the common people think are part of the religion when they are not[^IA-2-78]. Raghib records a further meaning, recitation without understanding[^MR-mny]. Kilani gives three[^MTFQ-75].
 
@@ -147,12 +143,11 @@ On the Day of Judgement, the hypocrites are told what went wrong:
 
 !!! quote "Surah al-Hadid - 14"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     ... وَغَرَّتْكُمُ الْأَمَانِيُّ حَتَّىٰ جَاءَ أَمْرُ اللَّهِ وَغَرَّكُمْ بِاللَّهِ الْغَرُورُ
-    </div> (1) </div>
+    </div>
 
-    1. ... you were deceived by false desires, till the Command of Allâh came to pass. And the chief deceiver (Satan) deceived you in respect of Allâh.
+    *... you were deceived by false desires, till the Command of Allâh came to pass. And the chief deceiver (Satan) deceived you in respect of Allâh.*
 
 *Amānī* deceived them. The same pairing appears when Satan "promises them and fills them with wishes" (4:120), using a form of the same root: *yumannīhim*. Raghib explains it as planting a wish in someone by deceiving them[^MR-mny].
 
@@ -160,12 +155,11 @@ And then comes a question that the Qur'an asks in four words:
 
 !!! quote "Surah an-Najm - 24"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     أَمْ لِلْإِنْسَانِ مَا تَمَنَّىٰ
-    </div> (1) </div>
+    </div>
 
-    1. Or shall man have what he wishes?
+    *Or shall man have what he wishes?*
 
 Al-Mutanabbī, centuries later, put the same truth into one of the most quoted lines in Arabic poetry:
 
@@ -175,7 +169,8 @@ Al-Mutanabbī, centuries later, put the same truth into one of the most quoted l
     مَا كُلُّ مَا يَتَمَنَّى الْمَرْءُ يُدْرِكُهُ ... تَجْرِي الرِّيَاحُ بِمَا لَا تَشْتَهِي السُّفُنُ
     </div>
 
-Roughly: *Not everything a man wishes for, he reaches. The winds blow in directions the ships do not desire.*[^mutanabbi] 
+    *Not everything a man wishes for, he reaches. The winds blow in directions the ships do not desire.*[^mutanabbi]
+
 
 #### Not every *tamannī* is empty
 
@@ -183,12 +178,11 @@ So far it sounds as if *tamannī* is always a fantasy. But read this, addressed 
 
 !!! quote "Surah Ali 'Imran - 143"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَلَقَدْ كُنْتُمْ تَمَنَّوْنَ الْمَوْتَ مِنْ قَبْلِ أَنْ تَلْقَوْهُ فَقَدْ رَأَيْتُمُوهُ وَأَنْتُمْ تَنْظُرُونَ
-    </div> (1) </div>
+    </div>
 
-    1. You did indeed wish for death (Ash-Shahâdah - martyrdom) before you met it. Now you have seen it openly with your own eyes.
+    *You did indeed wish for death (Ash-Shahâdah - martyrdom) before you met it. Now you have seen it openly with your own eyes.*
 
 These were believers wishing for martyrdom. The ayah tests the wish against reality ("now you have seen it"), but it does not call the wish a lie. This fits Raghib's point of view (that "most, not all" *tamannī* is false) better than Kilani's (that *tamannī* is always false).
 
@@ -216,22 +210,20 @@ The best way to feel the difference between *tamannī* and *wadd* is to read thr
 
 !!! quote "Surah al-Baqarah - 94-95"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     قُلْ إِنْ كَانَتْ لَكُمُ الدَّارُ الْآخِرَةُ عِنْدَ اللَّهِ خَالِصَةً مِنْ دُونِ النَّاسِ فَتَمَنَّوُا الْمَوْتَ إِنْ كُنْتُمْ صَادِقِينَ
     وَلَنْ يَتَمَنَّوْهُ أَبَدًا بِمَا قَدَّمَتْ أَيْدِيهِمْ ۗ وَاللَّهُ عَلِيمٌ بِالظَّالِمِينَ
-    </div> (1) </div>
+    </div>
 
-    1. Say to (them): "If the home of the Hereafter with Allâh is indeed for you specially and not for others, of mankind, then long for death if you are truthful." But they will never long for it because of what their hands have sent before them (i.e. what they have done). And Allâh is All-Aware of the Zâlimûn (polytheists and wrong-doers).
+    *Say to (them): "If the home of the Hereafter with Allâh is indeed for you specially and not for others, of mankind, then long for death if you are truthful." But they will never long for it because of what their hands have sent before them (i.e. what they have done). And Allâh is All-Aware of the Zâlimûn (polytheists and wrong-doers).*
 
 !!! quote "Surah al-Baqarah - 96"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَلَتَجِدَنَّهُمْ أَحْرَصَ النَّاسِ عَلَىٰ حَيَاةٍ وَمِنَ الَّذِينَ أَشْرَكُوا ۚ يَوَدُّ أَحَدُهُمْ لَوْ يُعَمَّرُ أَلْفَ سَنَةٍ وَمَا هُوَ بِمُزَحْزِحِهِ مِنَ الْعَذَابِ أَنْ يُعَمَّرَ ۗ وَاللَّهُ بَصِيرٌ بِمَا يَعْمَلُونَ
-    </div> (1) </div>
+    </div>
 
-    1. And verily, you will find them (the Jews) the greediest of mankind for life and (even greedier) than those who ascribe partners to Allâh (and do not believe in Resurrection - Majûs, pagans, and idolaters). Everyone of them wishes that he could be given a life of a thousand years. But the grant of such life will not save him even a little from (due) punishment. And Allâh is All-Seer of what they do.
+    *And verily, you will find them (the Jews) the greediest of mankind for life and (even greedier) than those who ascribe partners to Allâh (and do not believe in Resurrection - Majûs, pagans, and idolaters). Everyone of them wishes that he could be given a life of a thousand years. But the grant of such life will not save him even a little from (due) punishment. And Allâh is All-Seer of what they do.*
 
 They are challenged to *tamannā* death, and they never will. Instead, each of them *yawaddu* to live a thousand years. 
 
@@ -241,12 +233,11 @@ Then there is a famous ayah that opens Surah al-Hijr:
 
 !!! quote "Surah al-Hijr - 2"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     رُبَمَا يَوَدُّ الَّذِينَ كَفَرُوا لَوْ كَانُوا مُسْلِمِينَ
-    </div> (1) </div>
+    </div>
 
-    1. How much would those who disbelieved wish that they had been Muslims [those who have submitted themselves to Allâh’s Will in Islâm i.e. Islâmic Monotheism - this will be on the Day of Resurrection when they will see the disbelievers going to Hell and the Muslims going to Paradise].
+    *How much would those who disbelieved wish that they had been Muslims [those who have submitted themselves to Allâh’s Will in Islâm i.e. Islâmic Monotheism - this will be on the Day of Resurrection when they will see the disbelievers going to Hell and the Muslims going to Paradise].*
 
 Here the scholars differ. Kilani sees both senses of the root in this ayah, love and wishing together[^MTFQ-75]. Raghib lists it under the wishing sense only[^MR-wdd]. Ibn Kathīr explains it as regret: they will wish they had been Muslims, and he glosses *yawaddu* with *yatamannawna*, "they wish"[^IK-15-2].
 
@@ -256,12 +247,11 @@ Finally, the noun *wudd* appears once, and it is pure love, with no wishing in i
 
 !!! quote "Surah Maryam - 96"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ سَيَجْعَلُ لَهُمُ الرَّحْمَٰنُ وُدًّا
-    </div> (1) </div>
+    </div>
 
-    1. Verily, those who believe [in the Oneness of Allâh and in His Messenger (Muhammad صلى الله عليه وسلم)] and work deeds of righteousness, the Most Gracious (Allâh) will bestow love for them (in the hearts of the believers).
+    *Verily, those who believe [in the Oneness of Allâh and in His Messenger (Muhammad صلى الله عليه وسلم)] and work deeds of righteousness, the Most Gracious (Allâh) will bestow love for them (in the hearts of the believers).*
 
 ## ليت
 
@@ -280,8 +270,9 @@ The grammarians add an important detail. Al-ʿAynī defines *layta* as asking fo
     <div dir=rtl>
     فَيَا لَيْتَ الشَّبَابَ يَعُودُ يَوْمًا ... فَأُخْبِرَهُ بِمَا فَعَلَ الْمَشِيبُ
     </div>
+    
+    *If only youth would come back one day, so I could tell it what old age has done.*[^atahiyah]
 
-Roughly: *If only youth would come back one day, so I could tell it what old age has done.*[^atahiyah] Nobody expects youth to come back. That is the point. *Layta* is the sigh of someone who already knows the answer.
 
 ### Examples from Quran
 
@@ -289,12 +280,11 @@ Roughly: *If only youth would come back one day, so I could tell it what old age
 
 !!! quote "Surah an-Naba - 40"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     ... يَوْمَ يَنْظُرُ الْمَرْءُ مَا قَدَّمَتْ يَدَاهُ وَيَقُولُ الْكَافِرُ يَا لَيْتَنِي كُنْتُ تُرَابًا
-    </div> (1) </div>
+    </div>
 
-    1. ... the Day when man will see that (the deeds) which his hands have sent forth, and the disbeliever will say: "Woe to me! Would that I were dust!"
+    *... the Day when man will see that (the deeds) which his hands have sent forth, and the disbeliever will say: "Woe to me! Would that I were dust!"*
 
 There are others: wishing to be sent back (6:27), wishing one had taken a path with the Messenger (25:27), wishing one had never taken a certain friend (25:28), wishing one's record had never been given (69:25).
 
@@ -302,23 +292,21 @@ But *layta* is not only for the Hereafter. Watch how it works together with *tam
 
 !!! quote "Surah al-Qasas - 79"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     فَخَرَجَ عَلَىٰ قَوْمِهِ فِي زِينَتِهِ ۖ قَالَ الَّذِينَ يُرِيدُونَ الْحَيَاةَ الدُّنْيَا يَا لَيْتَ لَنَا مِثْلَ مَا أُوتِيَ قَارُونُ إِنَّهُ لَذُو حَظٍّ عَظِيمٍ
-    </div> (1) </div>
+    </div>
 
-    1. So he went forth before his people in his pomp. Those who were desirous of the life of the world, said: "Ah, would that we had the like of what Qârûn (Korah) has been given! Verily he is the owner of a great fortune."
+    *So he went forth before his people in his pomp. Those who were desirous of the life of the world, said: "Ah, would that we had the like of what Qârûn (Korah) has been given! Verily he is the owner of a great fortune."*
 
 And after the earth swallowed him:
 
 !!! quote "Surah al-Qasas - 82"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     وَأَصْبَحَ الَّذِينَ تَمَنَّوْا مَكَانَهُ بِالْأَمْسِ يَقُولُونَ وَيْكَأَنَّ اللَّهَ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ ۖ لَوْلَا أَنْ مَنَّ اللَّهُ عَلَيْنَا لَخَسَفَ بِنَا ۖ وَيْكَأَنَّهُ لَا يُفْلِحُ الْكَافِرُونَ
-    </div> (1) </div>
+    </div>
 
-    1. And those who had desired (for a position like) his position the day before, began to say: "Know you not that it is Allâh Who enlarges the provision or restricts it to whomsoever He pleases of His slaves. Had it not been that Allâh was Gracious to us, He could have caused the earth to swallow us up (also)! Know you not that the disbelievers will never be successful.
+    *And those who had desired (for a position like) his position the day before, began to say: "Know you not that it is Allâh Who enlarges the provision or restricts it to whomsoever He pleases of His slaves. Had it not been that Allâh was Gracious to us, He could have caused the earth to swallow us up (also)! Know you not that the disbelievers will never be successful.*
 
 Yesterday they *said* "*yā layta*". Today the Qur'an *describes* them as "those who *tamannaw* his place". The same wish, seen from two sides: *layta* is what came out of their mouths; *tamannā* is the name for what was going on in their heads. And overnight, the daydream had turned into relief that it never came true.
 
@@ -326,12 +314,11 @@ One last *layta*, and it is the gentlest one in the Qur'an. The man who urged hi
 
 !!! quote "Surah Ya-Sin - 26"
 
-    <div class="annotate" markdown>
     <div dir=rtl>
     قِيلَ ادْخُلِ الْجَنَّةَ ۖ قَالَ يَا لَيْتَ قَوْمِي يَعْلَمُونَ
-    </div> (1) </div>
+    </div>
 
-    1. It was said (to him when the disbelievers killed him): "Enter Paradise." He said: "Would that my people knew
+    *It was said (to him when the disbelievers killed him): "Enter Paradise." He said: "Would that my people knew*
 
 No regret for himself here. His first wish in Paradise is for his people. And according to Hilali and Khan's bracketed addition, this was said "when the disbelievers killed him".
 
