@@ -20,8 +20,8 @@ body {
 /* Arabic: larger, with room between lines for full tashkeel */
 .md-typeset [dir=rtl] {
   font-family: "Scheherazade New", "Noto Naskh Arabic", serif;
-  font-size: 1.45em;
-  line-height: 2.2;
+  font-size: 1.25em;
+  line-height: 2;
 }
 
 /* Quotes: same size as body, a little more space around them */
@@ -35,10 +35,12 @@ body {
   font-size: 0.85em;
 }
 
-/* Comfortable line length on wide screens */
-.md-content__inner {
-  max-width: 70ch;
-  margin-inline: auto;
+/* Comfortable line length on wide screens (phones keep Material's side margins) */
+@media screen and (min-width: 76.25em) {
+  .md-content__inner {
+    max-width: 70ch;
+    margin-inline: auto;
+  }
 }
 
 /* Softer text colour in dark mode */
