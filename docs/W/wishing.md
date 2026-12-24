@@ -12,7 +12,7 @@ title: To wish
 !!! info "Synonyms in English"
     to hope, to long for, to crave, to daydream, "if only"
 
-*if wishes were horses, beggars would ride.*  
+*If wishes were horses, beggars would ride.*  
 (a seventeenth-century proverb and nursery rhyme. See [Wikipedia article](https://en.wikipedia.org/wiki/If_wishes_were_horses,_beggars_would_ride))
 
 Wish. We use this same word in English when a child is blowing out his birthday candles, or when a student hopes that the exam is easy, or when a man on his deathbed wishes he had lived differently. 
@@ -53,7 +53,7 @@ Kilani adds another shade to its meaning. For him, *amal* is a wish that is expe
 
 It is interesting to see that in the first half both words for hope appear: *arjū* and *āmulu*. The second half is pure *amal*: he keeps hoping while expecting nothing.
 
-### Examples from Quran
+### Examples from Qur'an
 
 *Amal* appears only twice in the Qur'an, and interestingly the two uses are quite different in the emotion they convey.
 
@@ -115,7 +115,7 @@ Because a picture with nothing behind it is half a lie already, the verb *tamann
 
 Ibn ʿĀshūr further explains the connection beautifully: a liar only lies because he wishes the world were the way he describes it[^IA-2-78].
 
-### Examples from Quran
+### Examples from Qur'an
 
 The plural *amānī* is the Qur'an's word for comfortable stories people tell themselves. When some of the People of the Book claimed that only they would enter Paradise, the reply was short:
 
